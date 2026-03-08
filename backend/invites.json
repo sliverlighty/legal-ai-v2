@@ -1,0 +1,67 @@
+{
+  "VIP888": {
+    "limit": 10,
+    "used": 1,
+    "note": "给老板的测试码"
+  },
+  "TEST01": {
+    "limit": 3,
+    "used": 3,
+    "note": "给测试A的"
+  },
+  "TEST02": {
+    "limit": 3,
+    "used": 2,
+    "note": "给测试B的"
+  },
+  "LegalOutlaw-W5XU": {
+    "limit": 3,
+    "used": 0,
+    "note": "批量生成"
+  },
+  "LegalOutlaw-6192": {
+    "limit": 3,
+    "used": 0,
+    "note": "批量生成"
+  },
+  "LegalOutlaw-3PLN": {
+    "limit": 3,
+    "used": 0,
+    "note": "批量生成"
+  },
+  "LegalOutlaw-ZK73": {
+    "limit": 3,
+    "used": 0,
+    "note": "批量生成"
+  },
+  "LegalOutlaw-PYRH": {
+    "limit": 3,
+    "used": 0,
+    "note": "批量生成"
+  },
+  "LegalOutlaw-E3X3": {
+    "limit": 3,
+    "used": 0,
+    "note": "批量生成"
+  },
+  "LegalOutlaw-ZX8V": {
+    "limit": 3,
+    "used": 0,
+    "note": "批量生成"
+  },
+  "LegalOutlaw-13CI": {
+    "limit": 3,
+    "used": 0,
+    "note": "批量生成"
+  },
+  "LegalOutlaw-6V9W": {
+    "limit": 3,
+    "used": 0,
+    "note": "批量生成"
+  },
+  "LegalOutlaw-M7X8": {
+    "limit": 3,
+    "used": 0,
+    "note": "批量生成"
+  }
+}

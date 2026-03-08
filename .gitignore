@@ -1,0 +1,78 @@
+# === 核心隐私与安全 (绝对禁止上传) ===
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.pem
+*.key
+auth_token*
+
+# === 备份与压缩包 (回答你的疑问) ===
+# 忽略所有带 bak, backup 字样的文件夹
+*_bak/
+*_bak_*
+*_backup/
+# 忽略所有压缩格式
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# === Python 环境与缓存 ===
+venv/
+env/
+ENV/
+bin/
+lib/
+include/
+pyvenv.cfg
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# === Node.js (前端依赖) ===
+node_modules/
+/frontend/.next/
+/frontend/out/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# === 操作系统垃圾文件 ===
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# === 编译器与 IDE (VS Code, JetBrains) ===
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+.idea/
+*.swp
+*.swo
+
+# === 日志与运行状态 ===
+logs
+*.log
+npm-debug.log*
+pm2.log
+.pm2/
+pids/
+lib-cov/
+coverage/
+
+# === 数据库与临时文件 ===
+*.db
+*.sqlite3
+temp/
+tmp/
